@@ -18,7 +18,7 @@ window.CITE = {
   telephone: "",            // ex. "+243 81 000 0000"
   whatsapp: "",             // chiffres uniquement, ex. "243810000000"
   email: "",                // ex. "contact@citedeladestinee.org"
-  facebook: "https://www.facebook.com/search/top?q=Cit%C3%A9%20Dela%20Destin%C3%A9e",
+  facebook: "https://www.facebook.com/profile.php?id=61588304255530",
   youtube: "",
 
   // --- Adresse ---
